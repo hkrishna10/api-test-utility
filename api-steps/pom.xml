@@ -1,0 +1,22 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0">
+  <parent>
+    <groupId>com.utility</groupId>
+    <artifactId>api-test-utility</artifactId>
+    <version>1.0.0</version>
+  </parent>
+  <artifactId>api-steps</artifactId>
+
+  <dependencies>
+    <dependency>
+      <groupId>com.utility</groupId>
+      <artifactId>api-core</artifactId>
+      <version>1.0.0</version>
+    </dependency>
+
+    <dependency>
+      <groupId>io.cucumber</groupId>
+      <artifactId>cucumber-java</artifactId>
+      <version>7.14.0</version>
+    </dependency>
+  </dependencies>
+</project>
